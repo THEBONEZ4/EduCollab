@@ -1,0 +1,6 @@
+{
+  "name": "EduCollab",
+  "description": "Platform kolaborasi belajar siswa lintas jurusan PPLG, TJKT, dan DKV untuk berbagi keahlian, menemukan mentor sebaya, dan membangun proyek bersama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
